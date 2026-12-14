@@ -325,6 +325,12 @@
       color: var(--text-muted);
       text-align: center;
     }
+
+    /* Images */
+    img {
+      width: 100%;
+      height: 100%;
+    }
   </style>
 </head>
 <body>
