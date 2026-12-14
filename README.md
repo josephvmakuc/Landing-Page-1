@@ -350,7 +350,7 @@
     <p class="muted-text">
       IT Helpdesk Specialist &amp; End-User Support Technician | Philadelphia, PA
     </p>
-    ![Image of white individual with close-cropped brown hair in polo shirt unscrewing a screw from the underside of a laptop on a desk next to a diagram with many screws already attached via tape](images/DesktopValidation.jpg)
+    <img src="https://github.com/josephvmakuc/Landing-Page-1/blob/e0821d926d43d57f7bb063aad820bed9ad92cfc7/UnscrewingLaptop.jpg" alt="Image of white individual with close-cropped brown hair in polo shirt unscrewing a screw from the underside of a laptop on a desk next to a diagram with many screws already attached via tape">
     <p>
       Dedicated IT Technician with CompTIA A+ certification, 600+ hours of hands-on hardware/networking training at Per Scholas, and over 10 years of user support experience across healthcare, academic, and cultural institutions. Specializes in Tier 1/2 endpoint troubleshooting, operating system administration, networking fundamentals, security compliance, and comprehensive technical documentation.
     </p>
